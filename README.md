@@ -43,6 +43,7 @@ The main idea behind this project is to make file integrity checking simple whil
 
 ## Project Structure
 
+```text
 fileguard/
 ├── index.html
 ├── src/
@@ -55,39 +56,51 @@ fileguard/
 │       ├── snapshotService.js
 │       └── verificationService.js
 └── vite.config.js
+```
 
-
-Getting Started
+## Getting Started
 
 To run FileGuard on your computer:
 
 1. Clone the repository
 
-git clone <your-repository-link>
+```bash
+git clone https://github.com/srilathapotla25/fileguard.git
+```
 
 2. Open the project folder
 
+```bash
 cd fileguard
+```
 
 3. Install the dependencies
 
+```bash
 npm install
+```
 
 4. Start the development server
 
+```bash
 npm run dev
+```
 
 Open the local URL displayed in your terminal (usually "http://localhost:5173/").
 
-Create a Production Build
+## Create a Production Build
 
 To build the project for production:
 
+```bash
 npm run build
+```
 
 To preview the production build locally:
 
+```bash
 npm run preview
+```
 
 ## How to Use
 

@@ -1,4 +1,4 @@
-#FileGuard – Local File Integrity Checker
+# FileGuard – Local File Integrity Checker
 
 FileGuard is a browser-based tool that helps you keep track of your files and check whether they have been changed over time.
 
@@ -6,7 +6,13 @@ It works by creating a SHA-256 fingerprint for each selected file and saving it 
 
 The main idea behind this project is to make file integrity checking simple while keeping the files and their contents private.
 
-##Features
+## Live Demo
+[Open FileGuard Live](https://fileguard-liard.vercel.app)
+
+## features
+![FileGuard Overview](screenshots/overview.png)
+
+## Features
 
 - Create Snapshots: Select multiple files or drag and drop them to create a snapshot with a name of your choice.
 - SHA-256 Hashing: Generate a unique SHA-256 hash for each file using the browser's Web Crypto API.
@@ -18,7 +24,7 @@ The main idea behind this project is to make file integrity checking simple whil
 - Import and Export: Back up snapshots as JSON files and import them whenever needed.
 - Verification Reports: Download a JSON report containing the results of a file verification.
 
-##Technologies Used
+## Technologies Used
 
 - React – For building the user interface.
 - Vite – For the development environment and production build.
@@ -27,7 +33,7 @@ The main idea behind this project is to make file integrity checking simple whil
 - Web Crypto API – For generating SHA-256 hashes.
 - IndexedDB – For storing snapshots locally in the browser.
 
-##How It Works
+## How It Works
 
 1. Select the files you want to keep track of.
 2. FileGuard reads each file and generates its SHA-256 hash.
@@ -36,7 +42,7 @@ The main idea behind this project is to make file integrity checking simple whil
 5. FileGuard compares the newly generated hashes with the saved ones.
 6. The results show which files are unchanged, modified, missing, or newly added.
 
-##Project Structure
+## Project Structure
 
 fileguard/
 ├── index.html
@@ -84,7 +90,7 @@ To preview the production build locally:
 
 npm run preview
 
-##How to Use
+## How to Use
 
 Creating a snapshot
 

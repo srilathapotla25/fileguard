@@ -9,7 +9,6 @@ The main idea behind this project is to make file integrity checking simple whil
 ## Live Demo
 [Open FileGuard Live](https://fileguard-liard.vercel.app)
 
-## features
 ![FileGuard Overview](screenshots/overview.png)
 
 ## Features
